@@ -1,1 +1,0 @@
-hi my name is merlyn , i am learning LLM right now by training tiny LLM that using my sample text 
