@@ -1,5 +1,4 @@
 # Tiny-LLM
-# Tiny-LLM
 
 A small character-level language model in plain Python. It reads a short text, counts which character follows which, turns the counts into chances, and rolls dice to write new text.
 
