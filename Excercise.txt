@@ -1,0 +1,16 @@
+A tiny language model learns patterns by predicting the next token in a sequence.
+Tokenization splits raw text into subwords, characters, or byte-pair units before embedding.
+Self-attention lets each token weigh earlier context so pronouns and clauses stay consistent.
+Causal masking blocks future tokens during training so generation stays left-to-right.
+Cross-entropy loss compares predicted logits against the true next token ID.
+Small datasets overfit quickly, so repeating varied examples helps verify a pipeline.
+Clean plain text works for smoke tests, while instruction tuning uses structured pairs.
+
+Q: What does a tokenizer do?
+A: It maps text to integer IDs and back so matrix operations can run.
+
+Q: Why start with a toy corpus?
+A: It catches shape bugs, padding mistakes, and learning-rate blowups in seconds.
+
+def add(a, b):
+    return a + b
